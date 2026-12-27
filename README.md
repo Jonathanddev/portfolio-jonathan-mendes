@@ -1,2 +1,5 @@
-# portfolio-jonathan-mendes
-Portfólio demonstrativo Power Apps Power Automate Power BI Python Excel Machine Learning SQL
+# Portfólio Jonathan Mendes
+
+Vitrine pública: https://jonathanddev.github.io/portfolio-jonathan-mendes/
+
+Power Apps, Power Automate, Power BI, Python para Dados, Excel, SQL/MySQL e Machine Learning. Projetos demonstrativos; valor no orçamento.
