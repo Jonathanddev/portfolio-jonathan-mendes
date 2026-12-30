@@ -226,20 +226,29 @@ body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:
 @media(max-width:760px){.pp-sidebar{min-height:auto;padding:10px 12px}.pp-brand{padding-bottom:10px;margin-bottom:8px}.pp-logo{width:38px;height:38px}.pp-topbar{height:auto;min-height:56px;padding:10px 14px}.pp-hero{display:block;padding:32px 22px 8px}.pp-eyebrow{font-size:22px}.pp-art{height:260px;transform:scale(.8);margin:-8px 0}.pp-metrics{padding:8px 16px 20px}.pp-metric{min-height:96px}.pp-content .realstrip{margin:0 16px 24px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
+<style id="sidebar-icons-fix">
+/* Skills designer: frontend-design + Mestre Fluent 2 (grid 8, icone nav 18px, alvo 40px).
+   Icone de navegacao nao e ilustracao: tamanho fixo, sem esticar em nenhum breakpoint. */
+.pp-sidebar .pp-logo{width:42px;height:42px;flex:0 0 42px}
+.pp-sidebar .pp-nav{display:grid;gap:2px}
+.pp-sidebar .pp-nav a,.pp-sidebar .pp-nav button{display:flex;align-items:center;gap:10px;min-height:40px;padding:9px 12px;font-size:14px;line-height:1.3}
+.pp-sidebar .pp-nav a svg,.pp-sidebar .pp-nav button svg{width:18px;height:18px;min-width:18px;max-width:18px;flex:0 0 18px;stroke-width:1.8}
+@media(max-width:760px){.pp-sidebar .pp-logo{width:34px;height:34px;flex-basis:34px}.pp-sidebar .pp-nav{display:flex}.pp-sidebar .pp-nav a svg,.pp-sidebar .pp-nav button svg{width:16px;height:16px;min-width:16px;max-width:16px;flex-basis:16px}}
+</style>
 </head><body>
 <div class="pp-app">
 <aside class="pp-sidebar" id="rail"><div class="pp-brand">
-<svg class="pp-logo" viewBox="0 0 100 100"><defs><linearGradient id="pa" x2="1" y2="1"><stop stop-color="#e56cff"/><stop offset="1" stop-color="#7b13c7"/></linearGradient><linearGradient id="pb" x2="1" y2="1"><stop stop-color="#ff9af4"/><stop offset="1" stop-color="#d52be9"/></linearGradient></defs><path d="M13 39 43 8q6-6 12 0l31 31q6 6 0 12L55 82q-6 6-12 0L13 52q-6-6 0-13Z" fill="url(#pa)"/><path d="m49 9 39 38q6 6 0 12L61 86q-6 6-12 0L31 68l27-27-21-21Z" fill="url(#pb)"/></svg>
+<svg class="pp-logo" width="42" height="42" viewBox="0 0 100 100"><defs><linearGradient id="pa" x2="1" y2="1"><stop stop-color="#e56cff"/><stop offset="1" stop-color="#7b13c7"/></linearGradient><linearGradient id="pb" x2="1" y2="1"><stop stop-color="#ff9af4"/><stop offset="1" stop-color="#d52be9"/></linearGradient></defs><path d="M13 39 43 8q6-6 12 0l31 31q6 6 0 12L55 82q-6 6-12 0L13 52q-6-6 0-13Z" fill="url(#pa)"/><path d="m49 9 39 38q6 6 0 12L61 86q-6 6-12 0L31 68l27-27-21-21Z" fill="url(#pb)"/></svg>
 <b>Power Platform<br>Studio</b></div>
 <nav class="pp-nav" aria-label="Navegação principal">
-<a class="pp-active" href="#inicio"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg>Visão geral</a>
-<a href="#aplicativos"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>Meus aplicativos</a>
-<a href="#automacoes"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M9 6h6M7.5 8.5l3 6M16.5 8.5l-3 6"/></svg>Automações</a>
-<a href="#bi"><svg viewBox="0 0 24 24"><path d="M4 20V11h4v9M10 20V5h4v15M16 20V8h4v12"/></svg>Dashboards Power BI</a>
-<a href="#arquitetura"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Arquitetura de soluções</a>
-<a href="#competencias"><svg viewBox="0 0 24 24"><path d="m12 3 3 2 4 .5.5 4 2 3.5-2 3.5-.5 4-4 .5-3 2-3-2-4-.5-.5-4L2.5 13l2-3.5.5-4L9 5z"/><path d="m9 12 2 2 4-4"/></svg>Competências</a>
-<a href="#sobre"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Sobre mim</a>
-<a href="#contato"><svg viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Contato</a></nav><div class="pp-foot">Portfólio profissional — 2026</div></aside>
+<a class="pp-active" href="#inicio"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg>Visão geral</a>
+<a href="#aplicativos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>Meus aplicativos</a>
+<a href="#automacoes"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M9 6h6M7.5 8.5l3 6M16.5 8.5l-3 6"/></svg>Automações</a>
+<a href="#bi"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11h4v9M10 20V5h4v15M16 20V8h4v12"/></svg>Dashboards Power BI</a>
+<a href="#arquitetura"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Arquitetura de soluções</a>
+<a href="#competencias"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 3 2 4 .5.5 4 2 3.5-2 3.5-.5 4-4 .5-3 2-3-2-4-.5-.5-4L2.5 13l2-3.5.5-4L9 5z"/><path d="m9 12 2 2 4-4"/></svg>Competências</a>
+<a href="#sobre"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Sobre mim</a>
+<a href="#contato"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Contato</a></nav><div class="pp-foot">Portfólio profissional — 2026</div></aside>
 <main class="pp-main"><header class="pp-topbar"><div class="pp-top-title">Jonathan Mendes</div><div class="pp-divider"></div><div class="pp-subtitle">Power Apps &amp; Power Platform</div><div class="pp-spacer"></div>
 <label class="pp-search">⌕ <input id="gsearch" type="search" placeholder="Buscar no portfólio..." aria-label="Buscar no portfólio"></label><button class="pp-tool" id="lightBtn" aria-label="Tema claro">☼</button><div class="pp-divider"></div><button class="pp-tool" id="themeBtn" aria-label="Tema escuro">☾</button><img class="pp-avatar" id="avatar" alt="Jonathan Mendes" title="Jonathan Mendes"></header>
 <div class="pp-content"><section class="screen" id="scr-inicio"><div class="pp-hero"><div class="pp-copy"><p class="pp-eyebrow">Olá, eu sou</p><h1>Jonathan Mendes</h1><p class="pp-role">Analista de Power Platform</p><div class="pp-rule"></div><p class="pp-intro">Transformando ideias em soluções inteligentes com Power Apps, Power Automate e Power BI.</p><button class="pp-cta" data-go="apps">Explorar Projetos&nbsp; →</button></div>
