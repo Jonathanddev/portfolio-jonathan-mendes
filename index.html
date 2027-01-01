@@ -89,7 +89,7 @@ html:has(dialog[open]){overflow:hidden}dialog{width:min(840px,94vw);max-height:9
  <div class="available"><i></i>Disponível para projetos</div>
  <h1>Analista de<br><span>Power Platform</span></h1>
  <p>Crio aplicativos, automações e painéis para equipes que precisam controlar estoques, aprovar pedidos e acompanhar a produção.</p>
- <div class="buttons"><a class="btn primary" href="#projetos">Ver projetos <svg class="ic down" aria-hidden="true"><use href="#i-down"></use></svg></a><button class="btn ghost" id="try-reader"><svg class="ic play" aria-hidden="true"><use href="#i-play"></use></svg> Simular leitura</button></div>
+ <div class="buttons"><a class="btn primary" href="#projetos">Ver projetos <svg class="ic down" aria-hidden="true"><use href="#i-down"></use></svg></a></div>
 </div>
 <div class="scene" aria-label="Explore os projetos por tecnologia">
 <svg class="circuit" viewBox="0 0 660 495" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -1113,13 +1113,13 @@ function startTour(host,n,{standalone=false,locked=false,slide=0,device='',onNav
   <div class="pr-actions"><button class="pr-icon" type="button" data-max title="Tela cheia" aria-label="Tela cheia">${ico('maximize-2',18)}</button>${standalone?'':`<button class="pr-icon" data-close aria-label="Fechar apresentação" title="Fechar">${ico('x',21)}</button>`}</div></div>
   <div class="pr-layout"><aside class="pr-screens"><div class="pr-summary">${app.sub}</div><div class="pr-caption">${n===1?'Imagens':'Telas'}<span>${String(spec.names.length).padStart(2,'0')}</span></div>
    <div class="pr-items">${spec.names.map((label,j)=>`<button type="button" data-index="${j}"><b>${String(j+1).padStart(2,'0')}</b><span>${label}</span></button>`).join('')}</div>
-   ${!standalone?`<button type="button" class="pr-more" data-info>${ico('info',17)} ${n===1?'Detalhes e simulação':'Sobre o projeto'} ${ico('arrow-right',16)}</button>`:''}
+   ${!standalone?`<button type="button" class="pr-more" data-info>${ico('info',17)} ${'Sobre o projeto'} ${ico('arrow-right',16)}</button>`:''}
   </aside>
   <div class="pr-display"><div class="pr-tools"><div class="pr-group" role="group" aria-label="Formato da apresentação">${Object.entries(deviceLabels).map(([v,s])=>`<button type="button" data-device="${v}">${ico(deviceIcons[v],17)}<span>${s}</span></button>`).join('')}</div><button type="button" class="pr-icon" data-zoom-view aria-label="Ampliar tela" title="Ampliar tela"></button></div>
    <div class="pr-stage" style="--sc:${spec.color}" tabindex="0" aria-label="Visualização. Use as setas para trocar de tela."><div class="pr-canvas"></div></div>
    <div class="pr-navigate"><button type="button" class="pr-icon" data-step="-1" aria-label="Tela anterior">${prev}</button><label class="pr-slide"><span role="status"></span>${ico('chevron-down',15)}<select aria-label="Ir para a tela" data-goto>${spec.names.map((l,j)=>`<option value="${j}">${j+1}. ${l}</option>`).join('')}</select></label><button type="button" class="pr-icon" data-step="1" aria-label="Próxima tela">${next}</button></div>
    ${n===1?'<div class="pr-note">O enquadramento muda com o dispositivo. A imagem original permanece inteira, sem redesenho.</div>':''}
-   ${standalone?'':`<button type="button" class="pr-more pr-mobile" data-info>${ico('info',16)} ${n===1?'Detalhes e simulação':'Sobre o projeto'} ${ico('arrow-right',16)}</button>`}
+   ${standalone?'':`<button type="button" class="pr-more pr-mobile" data-info>${ico('info',16)} ${'Sobre o projeto'} ${ico('arrow-right',16)}</button>`}
   </div></div></div>`;
  const stage=id('.pr-stage'),canvas=id('.pr-canvas');
  function paint(reset=true){
