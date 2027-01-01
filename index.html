@@ -370,9 +370,9 @@ function openProject(d){
  const proposalNote=appIndex>1?'<p class="proposal-note"><strong>Proposta visual com dados de exemplo.</strong> O aplicativo está salvo no ambiente de desenvolvimento, ainda sem publicação.</p>':'';
  const tourButton=appIndex>=1&&appIndex<=17?'<p class="tourlink"><button id="tour" class="btn outline">'+(main?'Ver telas do aplicativo':'Ver telas no celular, iPad e desktop')+' '+line('next')+'</button></p>':'';
  const placeholder=!d.media.length&&!appIndex?'<p class="state">Projeto de portfólio com dados de exemplo.</p>':'';
- $('#content').innerHTML=badge(d)+'<h2 id="project-title">'+d.t+'</h2><p class="desc">'+d.desc+'</p>'+reason+proposalNote+tourButton+(main?simHTML:stages)+placeholder+(appIndex?'':gallery(d))+'<div class="detailactions"><button id="request" class="btn primary">Preparar pedido de orçamento '+line('next')+'</button><button class="textlink" data-close>Fechar</button></div>';
+ $('#content').innerHTML=badge(d)+'<h2 id="project-title">'+d.t+'</h2><p class="desc">'+d.desc+'</p>'+reason+proposalNote+tourButton+(main?'':stages)+placeholder+(appIndex?'':gallery(d))+'<div class="detailactions"><button id="request" class="btn primary">Preparar pedido de orçamento '+line('next')+'</button><button class="textlink" data-close>Fechar</button></div>';
  if(d.media.length&&!appIndex)paintPage(0);
- if(main)startDemo();
+ 
  const tourBtn=$('#tour');if(tourBtn)tourBtn.onclick=()=>openProject(d);
  $('#request').onclick=()=>{
   detail.close();
